@@ -53,7 +53,7 @@ This is how I improve AI-generated applications: locate the weak assumption, ins
 - **180Climate — Co-Founder and COO.** Lead four Indonesian REDD+/IFM development opportunities: screening, commercial preparation, fundraising strategy and partner coordination. Built the commercial and financing model for phased capital, landholder/community economics, returns and offtake pathways.
 - **Gemalto Indonesia — President Director and Country Manager.** Led country operations, executive customer relationships and multi-vendor consortia for national eID and ePassport tenders. With integration partner Phintraco, brought handheld-terminal and smart-card teams onto one acceptance target: 10,000 test transactions and a two-week pilot reached 99.7% success.
 - **Aserra Partners — Vice President of Business Development.** Sustainable-infrastructure opportunity development, waste-to-energy consortium coordination and a heavy-haulage electrification pilot in Indonesia.
-- **PT Ocean Metal Indo — Chief Operating and Commercial Officer, 2011–2023.** Led operations and commercial for an Indonesian resources company.
+- **PT Ocean Metal Indo — Chief Operating and Commercial Officer, 2011–2023.** Took the PT Tuhup coal concession (11,260 ha) from greenfield through production. Led origination, due diligence, acquisition and development, ran operations and led fund structuring through a managed divestiture process, coordinating customers, regulators, communities and delivery partners.
 
 180Climate’s affiliated PT Global Alam Lestari (GAL) project has VCS/CCB certification and Natural Climate Solutions Lighthouse recognition; BeZero recorded an A rating in November 2025.
 
